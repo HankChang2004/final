@@ -250,6 +250,9 @@ class PitchingAnalyzer {
 
             const response = await fetch(`${this.backendUrl}/analyze`, {
                 method: 'POST',
+                headers: {
+                    'ngrok-skip-browser-warning': 'true',
+                },
                 body: formData,
             });
 
